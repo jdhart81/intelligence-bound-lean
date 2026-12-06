@@ -112,6 +112,10 @@ The proofs rely on Mathlib's:
 - `ENNReal` — extended non-negative reals for handling ∞
 - `Filter.limsup` — asymptotic definitions of rates
 
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Good first issues are [labelled](https://github.com/jdhart81/intelligence-bound-lean/labels/good%20first%20issue).
+
 ## Authors
 
 - **Justin Hart** (Viridis LLC) — paper and formalization design
