@@ -2,7 +2,7 @@
 
 [![Lean proofs](https://github.com/jdhart81/intelligence-bound-lean/actions/workflows/lean.yml/badge.svg)](https://github.com/jdhart81/intelligence-bound-lean/actions/workflows/lean.yml)
 
-**Part of [Viridis Conservation](https://viridisconservation.com).** Read the research findings at [viridisconservation.com/research](https://viridisconservation.com/research).
+**Part of [Viridis Conservation](https://viridisconservation.com).** Read the research findings at [viridisconservation.com/findings](https://viridisconservation.com/findings).
 
 Lean 4 formalization of the mathematical results in
 **"The Intelligence Bound: Thermodynamic Limits on Learning Rate and Implications
