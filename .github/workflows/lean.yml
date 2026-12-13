@@ -44,3 +44,6 @@ jobs:
           set -o pipefail
           lake env lean scripts/AxiomAudit.lean | tee axioms.txt
           python3 scripts/check_axioms.py axioms.txt
+
+      - name: Run non-vacuity test
+        run: lake env lean -DwarningAsError=true test/NonVacuity.lean
