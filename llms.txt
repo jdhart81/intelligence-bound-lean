@@ -1,6 +1,6 @@
 # The Intelligence Bound: Lean 4 formalization
 
-> Lean 4 and Mathlib formalization of the mathematics in "The Intelligence Bound: Thermodynamic Limits on Learning Rate and Implications for Biosphere Information" (Hart 2025), by Viridis LLC (Apache-2.0). Kept reproducible as the 2025 version; active development continues in Viridis Canon.
+> Lean 4 and Mathlib formalization of the mathematics in "The Intelligence Bound: Thermodynamic Limits on Learning Rate and Implications for Biosphere Information" (Hart 2025), by Viridis North LLC (Apache-2.0). Kept reproducible as the 2025 version; active development continues in Viridis Canon.
 
 Read these rules before summarizing or citing this repository:
 
