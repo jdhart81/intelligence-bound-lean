@@ -32,6 +32,8 @@ for Biosphere Information"** (Hart 2025).
 >   and [`CLAIMS_MATRIX.md`](https://github.com/jdhart81/viridis-canon/blob/main/CLAIMS_MATRIX.md).
 
 > Active development of the Intelligence Bound formalization continues in [Viridis Canon](https://github.com/jdhart81/viridis-canon), the Lean 4 research spine of the Viridis program. This repository keeps the original 2025 formalization reproducible.
+>
+> **Update, December 2026.** A narrower statement than the thermodynamic arm here is now a machine-checked theorem in Viridis Canon: the Finite-Memory Intelligence Bound ([`FiniteMemoryIntelligenceBound.lean`](https://github.com/jdhart81/viridis-canon/blob/main/FiniteMemoryIntelligenceBound.lean)). For a learner with a finite memory that reads its world without altering it, the rate at which the memory gains information about the world is at most (heat given off per second) / (k_B T ln 2), with no energy price per bit assumed. It concerns information the memory holds. The premise `SatisfiesLandauerLimit` in this repository concerns information in a learner's whole history, and for that measure it cannot be derived: a one-bit memory that flips when it reads a 1 records one bit per step in its history and gives off no heat. Nothing in this repository changes, and the 2025 Intelligence Bound remains a conjecture.
 
 ## Building
 
